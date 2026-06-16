@@ -1,0 +1,4 @@
+# AI 學習地圖 · 純靜態，無 build
+[build]
+  publish = "."
+  command = ""
